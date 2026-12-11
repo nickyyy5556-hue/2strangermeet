@@ -1,2 +1,0 @@
-# 2strangermeet
-Stranger chat 
